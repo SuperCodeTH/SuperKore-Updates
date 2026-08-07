@@ -1,0 +1,6 @@
+﻿logs/
+*.log
+.DS_Store
+Thumbs.db
+releases/*.zip
+releases/*.exe

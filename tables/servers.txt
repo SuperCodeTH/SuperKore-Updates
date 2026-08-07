@@ -1,0 +1,132 @@
+# SuperKore — RoPlay private servers only (verified m.*:8443)
+# Source: pack/servers.menu.json
+
+[Eternal Origin]
+ip 168.222.60.40
+port 6900
+master_version 1
+version 55
+serverType laRO
+serverEncoding Thai
+addTableFolders laRO
+charBlockSize 247
+pinCode 0
+private 1
+recvpackets recvpackets_eternal-origin.txt
+
+[Aurora-RO]
+ip 168.222.60.82
+port 6900
+master_version 1
+version 55
+serverType laRO
+serverEncoding Thai
+addTableFolders laRO
+charBlockSize 247
+pinCode 0
+private 1
+recvpackets recvpackets_aurora-ro.txt
+
+[Furr-RO]
+ip 168.222.60.249
+port 6900
+master_version 1
+version 55
+serverType laRO
+serverEncoding Thai
+addTableFolders laRO
+charBlockSize 247
+pinCode 0
+private 1
+recvpackets recvpackets_furr-ro.txt
+
+[Ro-Ronin]
+ip 45.150.130.28
+port 6901
+master_version 1
+version 55
+serverType laRO
+serverEncoding Thai
+addTableFolders laRO
+charBlockSize 247
+pinCode 0
+private 1
+recvpackets recvpackets_ro-ronin.txt
+
+[Star-HiClass]
+ip 140.99.98.234
+port 6900
+master_version 1
+version 55
+serverType laRO
+serverEncoding Thai
+addTableFolders laRO
+charBlockSize 247
+pinCode 0
+private 1
+recvpackets recvpackets_star-hiclass.txt
+
+[Season One RO]
+ip 103.253.75.215
+port 53100
+master_version 1
+version 55
+serverType laRO
+serverEncoding Thai
+addTableFolders laRO
+charBlockSize 247
+pinCode 0
+private 1
+recvpackets recvpackets_season-one-ro.txt
+
+[Asgard-RO]
+ip 168.222.60.23
+port 6900
+master_version 1
+version 55
+serverType laRO
+serverEncoding Thai
+addTableFolders laRO
+charBlockSize 247
+pinCode 0
+private 1
+recvpackets recvpackets_asgard-ro.txt
+
+[Monti-RO]
+ip 103.253.74.200
+port 14171
+master_version 1
+version 55
+serverType laRO
+serverEncoding Thai
+addTableFolders laRO
+charBlockSize 247
+pinCode 0
+private 1
+recvpackets recvpackets_monti-ro.txt
+
+[Kafra-RO]
+ip 141.11.159.85
+port 21013
+master_version 1
+version 55
+serverType laRO
+serverEncoding Thai
+addTableFolders laRO
+charBlockSize 247
+pinCode 0
+private 1
+recvpackets recvpackets_kafra-ro.txt
+
+[Nebula-RO]
+ip 168.222.60.158
+port 9661
+master_version 1
+version 55
+serverType laRO
+serverEncoding Thai
+addTableFolders laRO
+charBlockSize 247
+pinCode 0
+private 1
+recvpackets recvpackets_nebula-ro.txt
