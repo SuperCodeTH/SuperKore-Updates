@@ -22,7 +22,7 @@ version 55
 serverType laRO
 serverEncoding Thai
 addTableFolders laRO
-charBlockSize 247
+charBlockSize 175
 pinCode 0
 private 1
 recvpackets recvpackets_aurora-ro.txt
