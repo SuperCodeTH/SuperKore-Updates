@@ -1,0 +1,17 @@
+{
+  "version": "1",
+  "plugins": [
+    {
+      "id": "live3d",
+      "name": "Live3D Viewer",
+      "description": "หน้าต่างดูตัวละครและแผนที่ 3D แบบเรียลไทม์",
+      "version": "0.2.1",
+      "batch": "20260809.2",
+      "type": "runtime-zip",
+      "url": "https://github.com/SuperCodeTH/SuperKore-Updates/releases/latest/download/Live3D-runtime-latest.zip",
+      "target": "gameview",
+      "archiveRoot": "gameview",
+      "optional": true
+    }
+  ]
+}

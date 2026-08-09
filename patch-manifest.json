@@ -1,0 +1,18 @@
+{
+  "version": "0.2.1",
+  "batch": "20260809.2",
+  "files": [
+    "tables/servers.txt",
+    "plugins/wsbridge/wsbridge.pl",
+    "plugins/live3d/live3d.pl",
+    "plugins/live3d/Live3D/ChatBridge.pm",
+    "plugins/live3d/Live3D/WxViewer.pm",
+    "control/sys.txt"
+  ],
+  "protected": [
+    "profiles/",
+    "logs/",
+    "runtime/",
+    "connector.env"
+  ]
+}
