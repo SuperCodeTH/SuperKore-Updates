@@ -12,12 +12,20 @@ Connector menu **อัปเดตแพตช์** fetches:
 | `tables/servers.txt` | Server list |
 | `tables/recvpackets_<tag>.txt` | Per-server recvpackets |
 | `plugins/wsbridge/wsbridge.pl` | Tunnel plugin |
+| `patch-manifest.json` | รายการไฟล์ที่อนุญาตให้แพตช์ |
+| `plugins/live3d/` + `control/sys.txt` | Live3D plugin และการเปิด plugin |
 
 Raw base:
 
 ```text
-https://raw.githubusercontent.com/SuperCodeTH/SuperKore-Updates/main/
+https://github.com/SuperCodeTH/SuperKore-Updates/raw/refs/heads/main/
 ```
+
+วิธีเพิ่มปลั๊กอินสำหรับ Plugin Store: [PLUGIN_STORE.md](PLUGIN_STORE.md)
+
+Connector จะสำรองไฟล์เดิมไว้ใน `runtime/patch-backups/` ก่อนเขียนทุกครั้ง และ rollback ล่าสุดได้จากหน้าแพตช์ ไฟล์ `profiles/`, `logs/`, `runtime/` และ `connector.env` ไม่อยู่ใน manifest และไม่ถูกทับโดยระบบแพตช์
+
+Live3D runtime เป็นไฟล์ใหญ่ จึงต้องอัปโหลดแยกเป็น GitHub Release asset ชื่อ `Live3D-runtime-latest.zip` โดย ZIP ต้องมี `gameview/start-live3d-deps.mjs` และ `gameview/robrowser/` จากนั้นลูกค้ากด **ติดตั้ง Live3D** ใน Connector Manager ได้
 
 ## How to publish a patch
 
