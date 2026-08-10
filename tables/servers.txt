@@ -1,5 +1,7 @@
 # SuperKore — RoPlay private servers only (verified m.*:8443)
-# Source: pack/servers.menu.json
+# Source: connector-manager/servers.menu.json — DO NOT hand-edit this file.
+# To add/change a server, edit servers.menu.json then run:
+#   node connector-manager/sync-servers.mjs
 
 [Eternal Origin]
 ip 168.222.60.40
@@ -130,3 +132,16 @@ charBlockSize 247
 pinCode 0
 private 1
 recvpackets recvpackets_nebula-ro.txt
+
+[RO-NWClassic]
+ip 168.222.60.129
+port 6900
+master_version 1
+version 55
+serverType laRO
+serverEncoding Thai
+addTableFolders laRO
+charBlockSize 247
+pinCode 0
+private 1
+recvpackets recvpackets_ro-nwclassic.txt
