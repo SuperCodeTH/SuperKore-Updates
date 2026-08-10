@@ -30,16 +30,15 @@ MyPlugin-1.0.0.zip
         └── README.md
 ```
 
-ตัวอย่าง Live3D:
+ตัวอย่าง KorePilot Monitor:
 
 ```text
-Live3D-runtime-latest.zip
-└── gameview/
-    ├── start-live3d-deps.mjs
-    └── robrowser/
+KorePilot-Monitor-1.1.0-beta.2.zip
+└── KorePilot/
+    └── KorePilot-Monitor.exe
 ```
 
-ห้ามให้ ZIP แตกแล้วเกิดชั้นซ้ำ เช่น `gameview/gameview/` หรือ `plugins/myplugin/myplugin/`
+ห้ามให้ ZIP แตกแล้วเกิดชั้นซ้ำ เช่น `KorePilot/KorePilot/` หรือ `plugins/myplugin/myplugin/`
 
 ### 2. อัปโหลด ZIP เป็น GitHub Release asset
 
@@ -61,10 +60,10 @@ URL แบบระบุ release:
 https://github.com/SuperCodeTH/SuperKore-Updates/releases/download/v1.0.0/MyPlugin-1.0.0.zip
 ```
 
-สำหรับไฟล์ที่ใช้เป็น latest alias เช่น Live3D ใช้ URL:
+สำหรับ KorePilot รุ่นทดสอบให้สร้าง GitHub prerelease และใช้ URL ที่ผูกกับ tag เพื่อไม่ให้กระทบ release ล่าสุดของ Connector:
 
 ```text
-https://github.com/SuperCodeTH/SuperKore-Updates/releases/latest/download/Live3D-runtime-latest.zip
+https://github.com/SuperCodeTH/SuperKore-Updates/releases/download/korepilot-v1.1.0-beta.2/KorePilot-Monitor-1.1.0-beta.2.zip
 ```
 
 ### 3. เพิ่มรายการใน `plugin-catalog.json`
@@ -159,4 +158,3 @@ https://github.com/SuperCodeTH/SuperKore-Updates/raw/refs/heads/main/plugin-cata
 - `patch-manifest.json` — รายการไฟล์แพตช์หลัก
 - `releases/README.txt` — แนวทางใช้ GitHub Releases สำหรับไฟล์ใหญ่
 - `PLUGIN_STORE.md` — คู่มือนี้
-

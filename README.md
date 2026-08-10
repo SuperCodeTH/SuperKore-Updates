@@ -25,7 +25,7 @@ https://github.com/SuperCodeTH/SuperKore-Updates/raw/refs/heads/main/
 
 Connector จะสำรองไฟล์เดิมไว้ใน `runtime/patch-backups/` ก่อนเขียนทุกครั้ง และ rollback ล่าสุดได้จากหน้าแพตช์ ไฟล์ `profiles/`, `logs/`, `runtime/` และ `connector.env` ไม่อยู่ใน manifest และไม่ถูกทับโดยระบบแพตช์
 
-Live3D runtime เป็นไฟล์ใหญ่ จึงต้องอัปโหลดแยกเป็น GitHub Release asset ชื่อ `Live3D-runtime-latest.zip` โดย ZIP ต้องมี `gameview/start-live3d-deps.mjs` และ `gameview/robrowser/` จากนั้นลูกค้ากด **ติดตั้ง Live3D** ใน Connector Manager ได้
+KorePilot Monitor แจกผ่าน Plugin Store เป็น GitHub prerelease asset แบบ ZIP ภายในต้องมี `KorePilot/KorePilot-Monitor.exe` จากนั้นลูกค้ากด **ติดตั้ง KorePilot Monitor** ใน Connector Manager ได้ ส่วน Live3D ไม่อยู่ใน Store แล้ว แต่ไฟล์ Live3D ที่ติดตั้งไว้ก่อนหน้าจะไม่ถูกลบอัตโนมัติ
 
 ## How to publish a patch
 
