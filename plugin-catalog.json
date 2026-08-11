@@ -13,6 +13,19 @@
       "target": "KorePilot",
       "archiveRoot": "KorePilot",
       "optional": true
+    },
+    {
+      "id": "aichat",
+      "name": "aiChat - AI Auto Responder",
+      "description": "ตอบแชทอัตโนมัติด้วย AI ฟรี (DeepSeek V4 Flash) กัน GM จับบอท ตรวจจับคำสั่งหลอก ตอบแบบมนุษย์ รองรับ Whisper + Public Chat",
+      "version": "1.0.0",
+      "batch": "20260812.1",
+      "type": "zip",
+      "url": "https://github.com/SuperCodeTH/SuperKore-Updates/releases/download/aichat-v1.0.0/aiChat-1.0.0.zip",
+      "sha256": "fd47d4f1e336781939aec8f4fbd2e2f1ed343bcb754da34284cc43845a20c933",
+      "target": "plugins",
+      "archiveRoot": "aiChat",
+      "optional": true
     }
   ]
 }
